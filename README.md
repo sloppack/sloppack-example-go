@@ -1,4 +1,4 @@
-# Night Express
+# Demo · Night Express
 
 A tunnel drawn with nested frames. A small interactive go example in the [sloppack](https://sloppack.github.io/) art series.
 

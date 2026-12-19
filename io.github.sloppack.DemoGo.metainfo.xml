@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="web-application">
+  <id>io.github.sloppack.DemoGo</id>
+  <name>Demo · Night Express</name>
+  <metadata_license>CC0-1.0</metadata_license>
+  <developer id="io.github.sloppack"><name>sloppack</name></developer>
+  <summary>Go · A tunnel of nested frames</summary>
+  <summary xml:lang="de">Go · Ein Tunnel aus verschachtelten Rahmen</summary>
+  <summary xml:lang="es">Go · Un túnel de marcos concéntricos</summary>
+  <summary xml:lang="fr">Go · Un tunnel de cadres emboîtés</summary>
+  <description>
+    <p>Explore this Go demo in your browser. Adjust the slider to change the composition, then save your own SVG print.</p>
+    <p xml:lang="de">Öffne diese Demo mit Go im Browser. Verändere die Komposition mit dem Schieberegler und speichere dein Bild als SVG.</p>
+    <p xml:lang="es">Abre esta demo de Go en tu navegador. Modifica la composición con el control deslizante y guarda tu obra en SVG.</p>
+    <p xml:lang="fr">Ouvrez cette démo Go dans votre navigateur. Modifiez la composition avec le curseur et enregistrez votre création au format SVG.</p>
+  </description>
+  <launchable type="url">https://sloppack.github.io/sloppack-example-go/</launchable>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Night Express · Go</caption>
+      <image type="source">https://raw.githubusercontent.com/sloppack/sloppack-example-go/fa81a9e63279cdf164d8a6db9757a565b1df0200/preview.png</image>
+    </screenshot>
+  </screenshots>
+</component>
