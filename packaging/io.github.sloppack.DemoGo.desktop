@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Night Express
+Comment=Interactive Go art demo from sloppack
+Exec=io.github.sloppack.DemoGo
+Icon=io.github.sloppack.DemoGo
+Categories=Graphics;
+Terminal=false
