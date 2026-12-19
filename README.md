@@ -1,5 +1,7 @@
 # Demo · Night Express
 
+[![Download on sloppack](https://sloppack.github.io/badge.svg)](https://sloppack.github.io/apps/sloppack/sloppack-example-go/)
+
 A tunnel drawn with nested frames. A small interactive go example in the [sloppack](https://sloppack.github.io/) art series.
 
 [Open the artwork](https://sloppack.github.io/sloppack-example-go/) · Move **Perspective** and save a standalone SVG print.
